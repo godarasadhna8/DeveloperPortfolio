@@ -1,0 +1,21 @@
+==================================
+Developer System Report
+Name : Sadhna Godara
+Roll No : 2601840007
+Date : Thu Dec  3 17:14:04 UTC 2026
+==================================
+
+CPU Model :                               AMD Ryzen AI 7 445 w/ Radeon 840M
+CPU Cores : 12
+
+Memory Information
+Used Memory  : 561Mi
+Total Memory : 7.3Gi
+
+Top 3 CPU Processes
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     93 systemd-udevd    0.1
+     50 systemd-journal  0.0
+
+Report generated successfully.
